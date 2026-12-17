@@ -60,6 +60,7 @@ Si el libro se devuelve en la fecha límite o antes, la mora es RD$0.00.
 Evidencias del funcionamiento
 Agrega las tres capturas de pantalla en una carpeta llamada imagenes
 dentro del proyecto y utiliza estos nombres para que se muestren en este
+
 ## Capturas de pantalla
 
 ### Cálculo de inscripción
