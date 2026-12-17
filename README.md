@@ -1,14 +1,17 @@
 Biblioteca - Sistema de Préstamos
+
 Información del proyecto
 - Nombre: María Pilar Vessania Silvence Yedi
 - Matrícula: 2025-3481
 - Asignatura: Programación Básica
 - Docente: Gamalier Reyes del Carmen
+- 
 Descripción
 Biblioteca es una aplicación de escritorio desarrollada en C# con
 Windows Forms. Su objetivo es registrar préstamos de libros, calcular la
 fecha límite de devolución y determinar si existe retraso y cuánto debe
 pagarse de mora.
+
 Funcionalidades
 - Registrar el nombre del estudiante.
 - Registrar el título y el código del libro.
@@ -23,6 +26,7 @@ Funcionalidades
   préstamo.
 - Mostrar mensajes de confirmación y advertencia.
 - Permitir salir del formulario mediante una confirmación.
+- 
 Tecnologías utilizadas
 - Lenguaje de programación: C#.
 - Entorno de desarrollo: Visual Studio.
@@ -30,6 +34,7 @@ Tecnologías utilizadas
 - Controles utilizados: TextBox, DateTimePicker, NumericUpDown, Label,
   Button y ErrorProvider.
 - Ventanas de mensajes: MessageBox.
+- 
 Cómo utilizar el sistema
 1. Ejecutar el proyecto en Visual Studio.
 2. Escribir el nombre del estudiante.
@@ -79,6 +84,7 @@ Fecha límite          04/12/2026
 Fecha de devolución   08/12/2026
 Días de retraso       4
 Mora                  RD$100.00
+
 Validaciones
 - El nombre del estudiante no puede quedar vacío.
 - El título del libro no puede quedar vacío.
