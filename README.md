@@ -1,101 +1,89 @@
-# Controles Avanzados -- Inscripción en FitZona
+Biblioteca - Sistema de Préstamos
+Información del proyecto
+- Nombre: María Pilar Vessania Silvence Yedi
+- Matrícula: 2025-3481
+- Asignatura: Programación Básica
+- Docente: Gamalier Reyes del Carmen
+Descripción
+Biblioteca es una aplicación de escritorio desarrollada en C# con
+Windows Forms. Su objetivo es registrar préstamos de libros, calcular la
+fecha límite de devolución y determinar si existe retraso y cuánto debe
+pagarse de mora.
+Funcionalidades
+- Registrar el nombre del estudiante.
+- Registrar el título y el código del libro.
+- Seleccionar la fecha en que se realiza el préstamo.
+- Indicar la cantidad de días del préstamo.
+- Calcular automáticamente la fecha límite de devolución.
+- Registrar la fecha en que se devuelve el libro.
+- Calcular los días de retraso, si los hay.
+- Calcular la mora a razón de RD$25.00 por cada día de retraso.
+- Validar que los campos de texto estén completos.
+- Evitar que se registre una devolución anterior a la fecha del
+  préstamo.
+- Mostrar mensajes de confirmación y advertencia.
+- Permitir salir del formulario mediante una confirmación.
+Tecnologías utilizadas
+- Lenguaje de programación: C#.
+- Entorno de desarrollo: Visual Studio.
+- Interfaz gráfica: Windows Forms.
+- Controles utilizados: TextBox, DateTimePicker, NumericUpDown, Label,
+  Button y ErrorProvider.
+- Ventanas de mensajes: MessageBox.
+Cómo utilizar el sistema
+1. Ejecutar el proyecto en Visual Studio.
+2. Escribir el nombre del estudiante.
+3. Escribir el título del libro.
+4. Introducir el código del libro.
+5. Seleccionar la fecha del préstamo.
+6. Indicar la cantidad de días que durará el préstamo.
+7. Presionar el botón Prestar para registrar la operación y mostrar
+   la fecha límite.
+8. Cuando se devuelva el libro, seleccionar la fecha en el campo
+   Devuelto el.
+9. Presionar Devolver para calcular los días de retraso y la mora
+   correspondiente.
+10. Presionar Salir para cerrar el formulario.
+Regla para calcular la mora
+El sistema cobra RD$25.00 por cada día de retraso.
 
-## Datos del estudiante
+Fórmula:
 
--   **Nombre:** María Pilar Vessania Silvence Yedi
--   **Matrícula:** 2025-3481
--   **Asignatura:** Programación Básica
--   **Docente:** Gamalier Reyes del Carmen
+Mora = Días de retraso × RD$25.00
 
-## Descripción del proyecto
-
-Este proyecto consiste en una aplicación de Windows Forms desarrollada
-en C# para registrar clientes en el gimnasio FitZona.
-
-El programa permite introducir los datos del cliente, seleccionar un
-plan, agregar servicios adicionales y elegir un método de pago. También
-realiza los cálculos correspondientes para mostrar el monto total que
-debe pagar el cliente.
-
-## Datos que se solicitan
-
--   Nombre del cliente.
--   Número de teléfono.
--   Edad.
--   Plan de inscripción.
--   Servicios adicionales.
--   Método de pago.
-
-## Planes disponibles
-
-  Plan            Precio
-  ---------- -----------
-  Básico       RD\$1,200
-  Estándar     RD\$1,800
-  Premium      RD\$2,500
-
-## Servicios adicionales
-
-  Servicio                   Precio
-  --------------------- -----------
-  Entrenador personal     RD\$1,000
-  Casillero                 RD\$300
-  Clases de spinning        RD\$500
-
-## Métodos de pago
-
--   **Efectivo:** aplica un descuento del 5%.
--   **Tarjeta:** aplica un recargo del 3%.
--   **Transferencia:** no aplica descuento ni recargo.
-
-## Funcionamiento del programa
-
-1.  Se introducen los datos personales del cliente.
-2.  Se selecciona uno de los planes disponibles.
-3.  Se habilitan los servicios adicionales.
-4.  Se selecciona el método de pago.
-5.  Se presiona el botón Calcular para obtener el subtotal, descuento,
-    recargo y total.
-6.  El botón Limpiar permite borrar los datos introducidos.
-7.  El botón Salir permite cerrar la aplicación después de confirmar.
-
-## Proceso de cálculo
-
-El programa suma el precio del plan y los servicios seleccionados para
-obtener el subtotal.
-
-Luego aplica el descuento o recargo correspondiente al método de pago
-elegido.
-
-**Total = Subtotal - Descuento + Recargo**
-
-## Validaciones
-
--   El nombre y el teléfono no pueden quedar vacíos.
--   Se debe seleccionar un plan.
--   Se debe seleccionar un método de pago.
--   La edad permitida está entre 14 y 80 años.
--   Los servicios adicionales permanecen deshabilitados hasta
-    seleccionar un plan.
-
-## Tecnologías utilizadas
-
--   C#
--   Windows Forms
--   Visual Studio
--   Git y GitHub
-
+Si el libro se devuelve en la fecha límite o antes, la mora es RD$0.00.
+Evidencias del funcionamiento
+Agrega las tres capturas de pantalla en una carpeta llamada imagenes
+dentro del proyecto y utiliza estos nombres para que se muestren en este
 ## Capturas de pantalla
 
-### 1. Cálculo de inscripción
+### Cálculo de inscripción
+![Cálculo de inscripción](Imagenes/calculo-inscripcion.png)
 
-### 2. Validación del nombre del cliente
+### Validación del nombre
+![Validación del nombre](Imagenes/validacion-nombre.png)
 
-### 3. Validación del teléfono
+### Validación del teléfono
+![Validación del teléfono](Imagenes/validacion-telefono.png)
 
-## Conclusión
+Ejemplo de funcionamiento
+Con los datos de prueba mostrados en las capturas:
 
-Con esta actividad pude practicar el uso de paneles, GroupBox y
-controles en Windows Forms. También aprendí a trabajar con eventos,
-realizar operaciones matemáticas y validar los datos introducidos por el
-usuario.
+  Dato                  Resultado
+  Estudiante            Marta López
+Libro                 Lógica
+Código                1001
+Fecha del préstamo    01/12/2026
+Duración              3 días
+Fecha límite          04/12/2026
+Fecha de devolución   08/12/2026
+Días de retraso       4
+Mora                  RD$100.00
+Validaciones
+- El nombre del estudiante no puede quedar vacío.
+- El título del libro no puede quedar vacío.
+- El código del libro no puede quedar vacío.
+- Primero debe registrarse el préstamo antes de procesar la
+  devolución.
+- La fecha de devolución no puede ser anterior a la fecha del
+  préstamo.
