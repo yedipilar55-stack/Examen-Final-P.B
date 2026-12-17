@@ -61,16 +61,18 @@ Evidencias del funcionamiento
 Agrega las tres capturas de pantalla en una carpeta llamada imagenes
 dentro del proyecto y utiliza estos nombres para que se muestren en este
 
-## Capturas de pantalla
+# Examen Final P.B.
 
-### Cálculo de inscripción
-![Cálculo de inscripción](Imagenes/calculo-inscripcion.png)
+## Imágenes del proyecto
 
-### Validación del nombre
-![Validación del nombre](Imagenes/validacion-nombre.png)
+### Imagen 1
+![Imagen 2](./2.png)
 
-### Validación del teléfono
-![Validación del teléfono](Imagenes/validacion-telefono.png)
+### Imagen 2
+![Imagen 377](./377.png)
+
+### Imagen 3
+![Imagen 755544](./755544.png)
 
 Ejemplo de funcionamiento
 Con los datos de prueba mostrados en las capturas:
